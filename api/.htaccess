@@ -1,0 +1,4 @@
+# Send /api/<route> to the API router (Hostinger / Apache)
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L,QSA]
